@@ -1,0 +1,134 @@
+/*!******************************************************************************************************************************************!*\
+  !*** external "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" ***!
+  \******************************************************************************************************************************************/
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap");
+/*!***************************!*\
+  !*** css ./src/style.css ***!
+  \***************************/
+
+:root {
+    --background: #151311;
+    --surface: #211e19;
+    --surface-light: #2c2720;
+    --gold: #c5a46d;
+    --gold-hover: #dfbd83;
+    --text: #f3ede3;
+    --muted: #aaa093;
+    --border: #40382d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px 8%;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--background);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-family: inherit;
+    font-size: 15px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    padding: 10px 5px;
+    transition: color 0.3s ease;
+}
+
+nav button:hover {
+    color: var(--gold-hover);
+}
+
+#content {
+    max-width: 1100px;
+    margin: 70px auto;
+    padding: 0 30px;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    color: var(--gold);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: var(--text);
+    font-size: 1.8rem;
+    margin: 25px 0 15px;
+}
+
+p {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 12px auto;
+}
+
+#content img {
+    width: min(100%, 650px);
+    height: 350px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    margin: 15px 0;
+}
+
+#content div {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    #content {
+        margin: 45px auto;
+        padding: 0 18px;
+    }
+
+    #content img {
+        height: 250px;
+    }
+}
+
+/*# sourceMappingURL=style.css.map*/
